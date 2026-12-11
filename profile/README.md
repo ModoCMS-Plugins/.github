@@ -37,6 +37,7 @@ Darmowe wtyczki do [Modo CMS](https://modocms.top/), rozwijane w tej organizacji
 | [Modo DeepL](https://github.com/ModoCMS-Plugins/plugin-modo-deepl) | Tłumaczenia przez DeepL: nowe szkice w tej samej grupie językowej, kolejka zadań, panel w edytorze i bezpieczny klucz API. | 1.0.0 | 8.0+ |
 | [Modo Newsletter](https://github.com/ModoCMS-Plugins/plugin-modo-newsletter) | Newsletter: podwójne potwierdzenie, kampanie HTML, kolejka wysyłki, eksport CSV, RODO i cron. | 1.0.1 | 8.0+ |
 | [Modo Ratings](https://github.com/ModoCMS-Plugins/plugin-modo-ratings) | Gwiazdki, kciuki i plus/minus: głosowanie gości, cooldown, limit IP, AJAX, fallback bez JS i AggregateRating JSON-LD. | 1.0.0 | 8.0+ |
+| [Modo Polls](https://github.com/ModoCMS-Plugins/plugin-modo-polls) | Ankiety i sondy: wiele pytań, jednokrotny/wielokrotny wybór, wyniki, harmonogram, limit IP i eksport CSV. | 1.0.0 | 8.0+ |
 
 **Zgłaszanie błędów i nowe wtyczki**
 
@@ -79,6 +80,7 @@ Free plugins for [Modo CMS](https://modocms.top/), developed in this organizatio
 | [Modo DeepL](https://github.com/ModoCMS-Plugins/plugin-modo-deepl) | DeepL translations: new drafts in the same language group, job queue, editor panel and safe API-key handling. | 1.0.0 | 8.0+ |
 | [Modo Newsletter](https://github.com/ModoCMS-Plugins/plugin-modo-newsletter) | Newsletter: double opt-in, HTML campaigns, delivery queue, CSV export, GDPR and cron. | 1.0.1 | 8.0+ |
 | [Modo Ratings](https://github.com/ModoCMS-Plugins/plugin-modo-ratings) | Stars, thumbs and plus/minus: guest voting, cooldown, IP limit, AJAX, no-JS fallback and AggregateRating JSON-LD. | 1.0.0 | 8.0+ |
+| [Modo Polls](https://github.com/ModoCMS-Plugins/plugin-modo-polls) | Polls and surveys: multiple questions, single/multiple choice, results, scheduling, IP limit and CSV export. | 1.0.0 | 8.0+ |
 
 **Bug reports and new plugins**
 
