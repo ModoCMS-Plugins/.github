@@ -39,7 +39,7 @@ Darmowe wtyczki do [Modo CMS](https://modocms.top/), rozwijane w tej organizacji
 | [Modo Ratings](https://github.com/ModoCMS-Plugins/plugin-modo-ratings) | Gwiazdki, kciuki i plus/minus: głosowanie gości, cooldown, limit IP, AJAX, fallback bez JS i AggregateRating JSON-LD. | 1.0.0 | 8.0+ |
 | [Modo Polls](https://github.com/ModoCMS-Plugins/plugin-modo-polls) | Ankiety i sondy: wiele pytań, jednokrotny/wielokrotny wybór, wyniki, harmonogram, limit IP i eksport CSV. | 1.0.0 | 8.0+ |
 | [Modo Click Counter](https://github.com/ModoCMS-Plugins/plugin-modo-click-counter) | Śledzenie kliknięć w linki, przyciski i `data-modo-click`: statystyki 7/30 dni, limit IP, retencja i eksport CSV. | 1.0.0 | 8.0+ |
-| [Modo Content Scheduler](https://github.com/ModoCMS-Plugins/plugin-modo-content-scheduler) | Bloki treści z harmonogramem: shortcode zarządzany i inline, daty start/koniec, status i czyszczenie cache. | 1.0.0 | 8.0+ |
+| [Modo Content Scheduler](https://github.com/ModoCMS-Plugins/plugin-modo-content-scheduler) | Bloki treści z harmonogramem: shortcode zarządzany i inline, daty start/koniec, status i czyszczenie cache. | 1.0.1 | 8.0+ |
 | [Modo VCard](https://github.com/ModoCMS-Plugins/plugin-modo-vcard) | Cyfrowe wizytówki: dane kontaktowe, linki społecznościowe, awatar i pobieranie pliku vCard 3.0. | 1.0.0 | 8.0+ |
 
 **Inspiracje i autorzy** — wtyczki inspirowane rozwiązaniami spoza Modo CMS mają w README sekcję „Inspiracja” oraz pole `credits` w `plugin.json` z nazwą, autorem i linkiem do oryginału. Implementacje są niezależne i nie kopiują kodu źródłowego.
@@ -87,7 +87,7 @@ Free plugins for [Modo CMS](https://modocms.top/), developed in this organizatio
 | [Modo Ratings](https://github.com/ModoCMS-Plugins/plugin-modo-ratings) | Stars, thumbs and plus/minus: guest voting, cooldown, IP limit, AJAX, no-JS fallback and AggregateRating JSON-LD. | 1.0.0 | 8.0+ |
 | [Modo Polls](https://github.com/ModoCMS-Plugins/plugin-modo-polls) | Polls and surveys: multiple questions, single/multiple choice, results, scheduling, IP limit and CSV export. | 1.0.0 | 8.0+ |
 | [Modo Click Counter](https://github.com/ModoCMS-Plugins/plugin-modo-click-counter) | Track clicks on links, buttons and `data-modo-click`: 7/30-day stats, IP limit, retention and CSV export. | 1.0.0 | 8.0+ |
-| [Modo Content Scheduler](https://github.com/ModoCMS-Plugins/plugin-modo-content-scheduler) | Scheduled content blocks: managed and inline shortcodes, start/end dates, status and cache purge. | 1.0.0 | 8.0+ |
+| [Modo Content Scheduler](https://github.com/ModoCMS-Plugins/plugin-modo-content-scheduler) | Scheduled content blocks: managed and inline shortcodes, start/end dates, status and cache purge. | 1.0.1 | 8.0+ |
 | [Modo VCard](https://github.com/ModoCMS-Plugins/plugin-modo-vcard) | Digital business cards: contact details, social links, avatar and vCard 3.0 download. | 1.0.0 | 8.0+ |
 
 **Credits** — plugins inspired by solutions outside Modo CMS include a “Credits” section in the README and a `credits` field in `plugin.json` with the original name, author and link. The implementations are independent and do not copy the original source code.
