@@ -28,7 +28,7 @@ Darmowe wtyczki do [Modo CMS](https://modocms.top/), rozwijane w tej organizacji
 | Wtyczka | Co robi | Wersja | PHP |
 | --- | --- | --- | --- |
 | [Modo Watermark](https://github.com/ModoCMS-Plugins/plugin-modo-watermark) | Znak wodny na zdjęciach nakładany **w przeglądarce** — pliki obrazów pozostają nietknięte. Obejmuje treści stron i wpisów, Modo Gallery, meta-galerie z pól niestandardowych, Modo Carousel / slider, lightbox oraz zwykłe obrazy w motywie (pola niestandardowe typu obraz lub galeria). Automatycznie pomija logo, nagłówek, stopkę, nawigację i awatary; każde zdjęcie można też wykluczyć klasą `mwm-skip`, atrybutem `data-no-watermark` lub własnym selektorem CSS. | 1.1.0 | 8.0+ |
-| [Modo Comments](https://github.com/ModoCMS-Plugins/plugin-modo-comments) | Komentarze do wpisów i stron: odpowiedzi w wątkach, moderacja, captcha (wbudowana, hCaptcha, reCAPTCHA, Turnstile), powiadomienia e-mail, antyspam i narzędzia prywatności (RODO). | 1.0.0 | 8.0+ |
+| [Modo Comments](https://github.com/ModoCMS-Plugins/plugin-modo-comments) | Komentarze do wpisów i stron: odpowiedzi w wątkach, moderacja, bezpieczna wbudowana captcha obrazkowa (GD, fallback matematyczny), hCaptcha, reCAPTCHA, Turnstile, powiadomienia e-mail, antyspam i narzędzia prywatności (RODO). | 1.1.0 | 8.0+ |
 
 **Zgłaszanie błędów i nowe wtyczki**
 
@@ -62,7 +62,7 @@ Free plugins for [Modo CMS](https://modocms.top/), developed in this organizatio
 | Plugin | What it does | Version | PHP |
 | --- | --- | --- | --- |
 | [Modo Watermark](https://github.com/ModoCMS-Plugins/plugin-modo-watermark) | Watermark on images drawn **in the browser** — image files stay untouched. Covers page and post content, Modo Gallery, custom-field meta galleries, Modo Carousel / slider, the lightbox and plain images anywhere in the theme (image or gallery custom fields). It skips logos, header, footer, navigation and avatars automatically; any image can also be excluded with the `mwm-skip` class, a `data-no-watermark` attribute or a custom CSS selector. | 1.1.0 | 8.0+ |
-| [Modo Comments](https://github.com/ModoCMS-Plugins/plugin-modo-comments) | Comments for posts and pages: threaded replies, moderation, captcha (built-in, hCaptcha, reCAPTCHA, Turnstile), e-mail notifications, anti-spam and privacy (GDPR) tools. | 1.0.0 | 8.0+ |
+| [Modo Comments](https://github.com/ModoCMS-Plugins/plugin-modo-comments) | Comments for posts and pages: threaded replies, moderation, a secure built-in image captcha (GD, math fallback), hCaptcha, reCAPTCHA, Turnstile, e-mail notifications, anti-spam and privacy (GDPR) tools. | 1.1.0 | 8.0+ |
 
 **Bug reports and new plugins**
 
