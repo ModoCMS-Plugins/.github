@@ -31,6 +31,8 @@ Darmowe wtyczki do [Modo CMS](https://modocms.top/), rozwijane w tej organizacji
 | [Modo Comments](https://github.com/ModoCMS-Plugins/plugin-modo-comments) | Komentarze do wpisów i stron: odpowiedzi w wątkach, moderacja, bezpieczna wbudowana captcha obrazkowa (GD, fallback matematyczny), opcjonalna akceptacja polityki prywatności, hCaptcha, reCAPTCHA, Turnstile, powiadomienia e-mail, antyspam i narzędzia prywatności (RODO). | 1.2.0 | 8.0+ |
 | [Modo TOC](https://github.com/ModoCMS-Plugins/plugin-modo-toc) | Automatyczny lub ręczny spis treści z nagłówków H2–H4: unikalne anchory, numeracja, sticky, płynne przewijanie i podświetlanie aktywnej sekcji. | 1.0.0 | 8.0+ |
 | [Modo SEO](https://github.com/ModoCMS-Plugins/plugin-modo-seo) | Audyt SEO treści, meta robots, Twitter Cards i schema.org JSON-LD; panel w edytorze, ocena 0–100, widget pulpitu. | 1.0.0 | 8.0+ |
+| [Modo FAQ](https://github.com/ModoCMS-Plugins/plugin-modo-faq) | Zestawy pytań i odpowiedzi: dostępne `<details>/<summary>`, shortcode, JSON-LD FAQPage, import/eksport JSON. | 1.0.0 | 8.0+ |
+| [Modo Tables](https://github.com/ModoCMS-Plugins/plugin-modo-tables) | Semantyczne tabele: nagłówek, podpis, przewijanie/stos, paski, obramowanie, import/eksport CSV. | 1.0.0 | 8.0+ |
 
 **Zgłaszanie błędów i nowe wtyczki**
 
@@ -67,6 +69,8 @@ Free plugins for [Modo CMS](https://modocms.top/), developed in this organizatio
 | [Modo Comments](https://github.com/ModoCMS-Plugins/plugin-modo-comments) | Comments for posts and pages: threaded replies, moderation, a secure built-in image captcha (GD, math fallback), optional privacy policy acceptance, hCaptcha, reCAPTCHA, Turnstile, e-mail notifications, anti-spam and privacy (GDPR) tools. | 1.2.0 | 8.0+ |
 | [Modo TOC](https://github.com/ModoCMS-Plugins/plugin-modo-toc) | Automatic or manual table of contents from H2–H4 headings: unique anchors, numbering, sticky mode, smooth scrolling and active section highlighting. | 1.0.0 | 8.0+ |
 | [Modo SEO](https://github.com/ModoCMS-Plugins/plugin-modo-seo) | Content SEO audit, meta robots, Twitter Cards and schema.org JSON-LD; editor panel, 0–100 score, dashboard widget. | 1.0.0 | 8.0+ |
+| [Modo FAQ](https://github.com/ModoCMS-Plugins/plugin-modo-faq) | FAQ sets: accessible `<details>/<summary>`, shortcode, FAQPage JSON-LD, JSON import/export. | 1.0.0 | 8.0+ |
+| [Modo Tables](https://github.com/ModoCMS-Plugins/plugin-modo-tables) | Semantic tables: header, caption, scroll/stack, striping, borders, CSV import/export. | 1.0.0 | 8.0+ |
 
 **Bug reports and new plugins**
 
