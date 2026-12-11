@@ -35,6 +35,7 @@ Darmowe wtyczki do [Modo CMS](https://modocms.top/), rozwijane w tej organizacji
 | [Modo Tables](https://github.com/ModoCMS-Plugins/plugin-modo-tables) | Semantyczne tabele: nagłówek, podpis, przewijanie/stos, paski, obramowanie, import/eksport CSV. | 1.0.0 | 8.0+ |
 | [Modo Events](https://github.com/ModoCMS-Plugins/plugin-modo-events) | Kalendarz wydarzeń: lista, siatka, widok miesięczny, cykliczność, kategorie, ICS i JSON-LD Event. | 1.0.0 | 8.0+ |
 | [Modo DeepL](https://github.com/ModoCMS-Plugins/plugin-modo-deepl) | Tłumaczenia przez DeepL: nowe szkice w tej samej grupie językowej, kolejka zadań, panel w edytorze i bezpieczny klucz API. | 1.0.0 | 8.0+ |
+| [Modo Newsletter](https://github.com/ModoCMS-Plugins/plugin-modo-newsletter) | Newsletter: podwójne potwierdzenie, kampanie HTML, kolejka wysyłki, eksport CSV, RODO i cron. | 1.0.0 | 8.0+ |
 
 **Zgłaszanie błędów i nowe wtyczki**
 
@@ -75,6 +76,7 @@ Free plugins for [Modo CMS](https://modocms.top/), developed in this organizatio
 | [Modo Tables](https://github.com/ModoCMS-Plugins/plugin-modo-tables) | Semantic tables: header, caption, scroll/stack, striping, borders, CSV import/export. | 1.0.0 | 8.0+ |
 | [Modo Events](https://github.com/ModoCMS-Plugins/plugin-modo-events) | Events calendar: list, grid, month view, recurrence, categories, ICS and Event JSON-LD. | 1.0.0 | 8.0+ |
 | [Modo DeepL](https://github.com/ModoCMS-Plugins/plugin-modo-deepl) | DeepL translations: new drafts in the same language group, job queue, editor panel and safe API-key handling. | 1.0.0 | 8.0+ |
+| [Modo Newsletter](https://github.com/ModoCMS-Plugins/plugin-modo-newsletter) | Newsletter: double opt-in, HTML campaigns, delivery queue, CSV export, GDPR and cron. | 1.0.0 | 8.0+ |
 
 **Bug reports and new plugins**
 
