@@ -33,6 +33,8 @@ Darmowe wtyczki do [Modo CMS](https://modocms.top/), rozwijane w tej organizacji
 | [Modo SEO](https://github.com/ModoCMS-Plugins/plugin-modo-seo) | Audyt SEO treści, meta robots, Twitter Cards i schema.org JSON-LD; panel w edytorze, ocena 0–100, widget pulpitu. | 1.0.0 | 8.0+ |
 | [Modo FAQ](https://github.com/ModoCMS-Plugins/plugin-modo-faq) | Zestawy pytań i odpowiedzi: dostępne `<details>/<summary>`, shortcode, JSON-LD FAQPage, import/eksport JSON. | 1.0.0 | 8.0+ |
 | [Modo Tables](https://github.com/ModoCMS-Plugins/plugin-modo-tables) | Semantyczne tabele: nagłówek, podpis, przewijanie/stos, paski, obramowanie, import/eksport CSV. | 1.0.0 | 8.0+ |
+| [Modo Events](https://github.com/ModoCMS-Plugins/plugin-modo-events) | Kalendarz wydarzeń: lista, siatka, widok miesięczny, cykliczność, kategorie, ICS i JSON-LD Event. | 1.0.0 | 8.0+ |
+| [Modo DeepL](https://github.com/ModoCMS-Plugins/plugin-modo-deepl) | Tłumaczenia przez DeepL: nowe szkice w tej samej grupie językowej, kolejka zadań, panel w edytorze i bezpieczny klucz API. | 1.0.0 | 8.0+ |
 
 **Zgłaszanie błędów i nowe wtyczki**
 
@@ -71,6 +73,8 @@ Free plugins for [Modo CMS](https://modocms.top/), developed in this organizatio
 | [Modo SEO](https://github.com/ModoCMS-Plugins/plugin-modo-seo) | Content SEO audit, meta robots, Twitter Cards and schema.org JSON-LD; editor panel, 0–100 score, dashboard widget. | 1.0.0 | 8.0+ |
 | [Modo FAQ](https://github.com/ModoCMS-Plugins/plugin-modo-faq) | FAQ sets: accessible `<details>/<summary>`, shortcode, FAQPage JSON-LD, JSON import/export. | 1.0.0 | 8.0+ |
 | [Modo Tables](https://github.com/ModoCMS-Plugins/plugin-modo-tables) | Semantic tables: header, caption, scroll/stack, striping, borders, CSV import/export. | 1.0.0 | 8.0+ |
+| [Modo Events](https://github.com/ModoCMS-Plugins/plugin-modo-events) | Events calendar: list, grid, month view, recurrence, categories, ICS and Event JSON-LD. | 1.0.0 | 8.0+ |
+| [Modo DeepL](https://github.com/ModoCMS-Plugins/plugin-modo-deepl) | DeepL translations: new drafts in the same language group, job queue, editor panel and safe API-key handling. | 1.0.0 | 8.0+ |
 
 **Bug reports and new plugins**
 
